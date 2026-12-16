@@ -6,13 +6,11 @@
         "dev": "next dev",
         "build": "next build",
         "start": "next start",
-        "lint": "next lint",
+        "lint": "eslint src",
         "serve": "http-server ./dist -p 7002 -c-1 --cors"
     },
     "dependencies": {
         "classnames": "^2.3.2",
-        "eslint": "8.39.0",
-        "eslint-config-next": "13.3.4",
         "http-server": "^14.1.1",
         "news-site-css": "file:../news-site-css",
         "next": "15.5.31",
@@ -20,12 +18,16 @@
         "react-dom": "18.2.0",
         "react-router-dom": "7.18.8",
         "react-router-hash-link": "^2.4.3",
-        "uuid": "^9.0.0"
+        "uuid": "11.1.1"
     },
     "overrides": {
         "cross-spawn": "7.1.2",
         "next": {
             "postcss": "8.5.35"
         }
+    },
+    "devDependencies": {
+        "@next/eslint-plugin-next": "16.5.2",
+        "eslint": "9.39.5"
     }
 }

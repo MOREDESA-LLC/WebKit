@@ -68,5 +68,8 @@ jobs:
           node -e 'const version = require("next/package.json").version; if (version !== "15.5.31") { throw new Error(`Expected Next.js 15.5.31, found ${version}`); }'
           npm ls next --depth=0
 
+      - name: Lint fixture
+        run: npm run lint
+
       - name: Build static fixture
         run: npm run build
